@@ -224,6 +224,7 @@ int main() {
                 cout << "[Error] Nama tidak boleh kosong! Silakan coba lagi.\n";
             }
         } while (data[i].nama.empty());
+        data[i].usia = inputAngka("Usia (tahun)             : ", 0, 120);
         // Fitur 2: Riwayat penyakit
         cout << "\nRiwayat Penyakit (0 = Tidak ada, 1 = Ada):" << endl;
         data[i].asma = inputAngka("1. Apakah memiliki riwayat Asma? (0/1)                    : ", 0, 1);
